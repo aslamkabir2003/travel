@@ -1,0 +1,123 @@
+
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 0 16px;
+  height: 64px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgb(97, 166, 176);
+  z-index: 999;
+ 
+
+  box-sizing: border-box;
+}
+
+
+
+/*-------*/
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 60%; 
+  object-fit: cover;
+  
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;    
+  gap: 18px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  height: 40px;
+  width: 50px;
+  margin-right: 40px;
+}
+.nav-links a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+}
+.auth-buttons button {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  background:rgb(47, 107, 79);
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+}
+
+
+
+
+/****/
+.nav-links a {
+  color: rgb(253, 253, 253);
+  text-decoration: none;
+  position: relative;
+  font-weight: bold;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: rgb(238, 255, 7);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+
+.auth-buttons button {
+  position: relative;
+  background: rgb(47, 107, 79);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.auth-buttons button::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  width: 0%;
+  height: 2px;
+  background: rgb(238, 255, 7);
+  transition: 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.auth-buttons button:hover::after {
+  width: 70%;
+}

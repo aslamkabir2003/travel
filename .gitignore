@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+
+# build tools
+dist/
+.vite/
+node_modules/.vite/
+
+# OS
+.DS_Store

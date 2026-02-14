@@ -1,0 +1,79 @@
+/* Hero Section */
+.home-hero {
+  height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  backdrop-filter: brightness(0.8);
+}
+
+.home-hero2 {
+  height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+/* ============================= */
+/* Search Section */
+/* ============================= */
+
+.search-wrapper {
+  position: relative;
+  width: 520px;
+  max-width: 90%;
+  margin-top: 200px;
+}
+
+/* Input */
+.search-wrapper input {
+  width: 100%;
+  padding: 14px 50px 14px 45px; /* left & right spacing for icons */
+  border-radius: 40px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+}
+
+/* Focus effect */
+.search-wrapper input:focus {
+  box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+}
+
+/* Left search icon */
+.left-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+/* Right mic icon */
+.search-icon {
+  position: absolute;
+  right: -65px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #555;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.search-icon:hover {
+  color: #6c5ce7;
+}
